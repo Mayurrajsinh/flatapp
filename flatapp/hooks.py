@@ -5,6 +5,15 @@ app_description = "flat app"
 app_email = "yoy@gmail.com"
 app_license = "mit"
 
+
+after_install = "flatapp.install.after_install"
+
+
+override_doctype_class = {
+    "Sales Invoice": "flatapp.flatapp.overrides.sales_invoice_override.CustomSalesInvoice"
+}
+
+
 # Apps
 # ------------------
 
@@ -26,7 +35,7 @@ app_license = "mit"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/flatapp/css/flatapp.css"
-# app_include_js = "/assets/flatapp/js/flatapp.js"
+app_include_js = "/assets/flatapp/js/override_mandatory.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/flatapp/css/flatapp.css"

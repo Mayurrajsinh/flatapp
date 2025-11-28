@@ -1,0 +1,87 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-24 15:35:40.163383",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "visitor_name",
+  "purpose",
+  "visiting_flat",
+  "vehicle_number",
+  "entry_time",
+  "exit_time",
+  "staff_assigned",
+  "is_active"
+ ],
+ "fields": [
+  {
+   "fieldname": "visitor_name",
+   "fieldtype": "Data",
+   "label": "visitor_name"
+  },
+  {
+   "fieldname": "purpose",
+   "fieldtype": "Data",
+   "label": "purpose"
+  },
+  {
+   "fieldname": "visiting_flat",
+   "fieldtype": "Data",
+   "label": "visiting_flat"
+  },
+  {
+   "fieldname": "vehicle_number",
+   "fieldtype": "Data",
+   "label": "vehicle_number"
+  },
+  {
+   "fieldname": "entry_time",
+   "fieldtype": "Data",
+   "label": "entry_time"
+  },
+  {
+   "fieldname": "exit_time",
+   "fieldtype": "Data",
+   "label": "exit_time"
+  },
+  {
+   "fieldname": "staff_assigned",
+   "fieldtype": "Data",
+   "label": "staff_assigned"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "is_active"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-24 15:37:47.382694",
+ "modified_by": "Administrator",
+ "module": "Flatapp",
+ "name": "GateEntry",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

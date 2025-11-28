@@ -1,0 +1,146 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:flat_number",
+ "creation": "2025-11-24 10:58:15.506150",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "is_active",
+  "society_structure",
+  "flat_number",
+  "block_number",
+  "mobile_number",
+  "email",
+  "owner_name",
+  "tenent_name",
+  "flat_avatar",
+  "last_update",
+  "maintenance",
+  "maintenance_paid",
+  "has_parking",
+  "parking_places_count",
+  "parking_rented_to",
+  "parcking_rent_price"
+ ],
+ "fields": [
+    {
+  "fieldname": "society",
+  "fieldtype": "Link",
+  "label": "Society",
+  "options": "society_structure",
+  },
+  {
+   "default": "0",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "is_Active"
+  },
+  {
+   "fieldname": "flat_number",
+   "fieldtype": "Data",
+   "label": "flat_number",
+   "unique": 1
+  },
+  {
+   "fieldname": "block_number",
+   "fieldtype": "Select",
+   "label": "block_number",
+   "options": "A\nB\nC\nD\nE\nF\nG\nH\nI\nJ\nK\nL\nM\nN\nO\nP\nQ\nR\nS\nT\nU\nV\nW\nX\nY\nZ"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Autocomplete",
+   "label": "mobile_number"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "email"
+  },
+  {
+   "fieldname": "owner_name",
+   "fieldtype": "Data",
+   "label": "owner_name"
+  },
+  {
+   "fieldname": "tenent_name",
+   "fieldtype": "Data",
+   "label": "tenent_name"
+  },
+  {
+   "fieldname": "flat_avatar",
+   "fieldtype": "Image",
+   "label": "flat_avatar"
+  },
+  {
+   "fieldname": "last_update",
+   "fieldtype": "Date",
+   "label": "last_update"
+  },
+  {
+   "default": "7000",
+   "fieldname": "maintenance",
+   "fieldtype": "Data",
+   "label": "maintenance"
+  },
+  {
+   "default": "0",
+   "fieldname": "maintenance_paid",
+   "fieldtype": "Check",
+   "label": "maintenance_paid"
+  },
+  {
+   "default": "0",
+   "fieldname": "has_parking",
+   "fieldtype": "Check",
+   "label": "has_parking"
+  },
+  {
+   "depends_on": "eval: doc.has_parking == 1",
+   "fieldname": "parking_places_count",
+   "fieldtype": "Int",
+   "label": "parking_places_count"
+  },
+  {
+   "depends_on": "eval: doc.has_parking == 1",
+   "fieldname": "parking_rented_to",
+   "fieldtype": "Data",
+   "label": "parking_rented_to"
+  },
+  {
+   "depends_on": "eval: doc.has_parking == 1",
+   "fieldname": "parcking_rent_price",
+   "fieldtype": "Int",
+   "label": "parcking_rent_price"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-26 12:01:08.459712",
+ "modified_by": "Administrator",
+ "module": "Flatapp",
+ "name": "flat_creator",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

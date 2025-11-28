@@ -1,0 +1,122 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "TCK-.#####",
+ "creation": "2025-11-26 10:49:05.327964",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "flat_number",
+  "flat_owner",
+  "phone",
+  "block",
+  "problem_type",
+  "problem_description",
+  "status",
+  "assigned_to",
+  "reported_on",
+  "resolved_on",
+  "remarks",
+  "problem_proof"
+ ],
+ "fields": [
+  {
+   "fieldname": "flat_number",
+   "fieldtype": "Link",
+   "label": "flat_number",
+   "options": "flat_creator"
+  },
+  {
+   "fetch_from": "flat_number.owner_name",
+   "fieldname": "flat_owner",
+   "fieldtype": "Data",
+   "label": "flat_owner"
+  },
+  {
+   "fetch_from": "flat_number.mobile_number",
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "phone"
+  },
+  {
+   "fieldname": "problem_type",
+   "fieldtype": "Select",
+   "label": "problem_type",
+   "options": "electric related\nwater related\ncleaning\nsecurity\ngarbage\nother"
+  },
+  {
+   "fetch_from": "flat_number.block_number",
+   "fieldname": "block",
+   "fieldtype": "Data",
+   "label": "block"
+  },
+  {
+   "default": "Open",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Open\nIn Progress\nResolved\nCancelled"
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Data",
+   "label": "Assigned Technician",
+   "options": "User"
+  },
+  {
+   "default": "Today",
+   "fieldname": "reported_on",
+   "fieldtype": "Datetime",
+   "label": "Reported On"
+  },
+  {
+   "fieldname": "resolved_on",
+   "fieldtype": "Datetime",
+   "label": "Resolved On"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Technician Remarks"
+  },
+  {
+   "fieldname": "problem_proof",
+   "fieldtype": "Table",
+   "label": "problem_proof",
+   "options": "flat_maintanace_ticket_img"
+  },
+  {
+   "fieldname": "problem_description",
+   "fieldtype": "Small Text",
+   "label": "Problem Description"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-26 11:44:21.761079",
+ "modified_by": "Administrator",
+ "module": "Flatapp",
+ "name": "flat_maintanace_ticket",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

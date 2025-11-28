@@ -1,0 +1,50 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "society-block-count-.######",
+ "creation": "2025-11-26 14:09:13.871240",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "block",
+  "floor",
+  "flat_no"
+ ],
+ "fields": [
+  {
+   "fieldname": "block",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "block"
+  },
+  {
+   "fieldname": "floor",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "floor"
+  },
+  {
+   "fieldname": "flat_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "flat_no"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-26 16:48:51.758850",
+ "modified_by": "Administrator",
+ "module": "Flatapp",
+ "name": "appartment_flat_structure",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
